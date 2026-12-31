@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-30T14:56:33.259380",
+  "fetched_at": "2026-12-31T15:08:51.697774",
   "source": "Kane County Recorder",
   "date_range": {
-    "from": "2026-12-23",
-    "to": "2026-12-30"
+    "from": "2026-12-24",
+    "to": "2026-12-31"
   },
   "total": 0,
   "with_address": 0,
